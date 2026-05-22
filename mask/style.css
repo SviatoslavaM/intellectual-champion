@@ -1,0 +1,298 @@
+.box {
+    position: relative;
+    top: 100px;
+    left: 50%;
+    animation: l 3s infinite;
+    transform-origin: center;
+}
+
+.body {
+    width: 50px;
+    height: 50px;
+    background-color: #bf360c;
+    top: 50px;
+    left: 30px;
+    position: absolute;
+    border-radius: 25%;
+}
+
+.arm {
+    width: 10px;
+    height: 20px;
+    background-color: #bf360c;
+    top: 53px;
+    left: -38px;
+    position: absolute;
+    border-radius: 25%;
+    transform: rotate(358deg);
+}
+
+.f {
+    width: 40px;
+    height: 40px;
+    background-color: #fdd835;
+    top: 9px;
+    left: 30px;
+    position: absolute;
+    border-radius: 100%;
+    border: 4px solid orange;
+}
+
+.eyes {
+    width: 10px;
+    height: 10px;
+    background-color: #3e2723;
+    top: 24px;
+    left: 40px;
+    position: absolute;
+    border-radius: 100%;
+    animation: g1 3s infinite;
+}
+
+@keyframes g1 {
+
+    0%,
+    98% {
+        transform: scaleY(1);
+    }
+
+    90% {
+        transform: scaleY(0.08);
+    }
+
+}
+
+.eyes2 {
+    width: 10px;
+    height: 10px;
+    background-color: #3e2723;
+    top: 25px;
+    left: 58px;
+    position: absolute;
+    border-radius: 100%;
+    animation: g1 3s infinite;
+
+}
+
+.fa {
+    width: 5px;
+    height: 5px;
+    background-color: #fff;
+    top: 28px;
+    left: 58px;
+    position: absolute;
+    border-radius: 100%;
+    animation: g1 3s infinite;
+
+}
+
+.so {
+    width: 5px;
+    height: 5px;
+    background-color: #fff;
+    top: 28px;
+    left: 43px;
+    position: absolute;
+    border-radius: 100%;
+    animation: g1 3s infinite;
+
+}
+
+.arm2 {
+    width: 10px;
+    height: 20px;
+    background-color: #bf360c;
+    top: 73px;
+    left: -38px;
+    position: absolute;
+    border-radius: 25%;
+    animation: hhh 3s infinite ease-in-out;
+}
+
+@keyframes h {
+
+    0%,
+    98% {
+        transform: rotate(0deg)
+    }
+
+    90% {
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes hhh {
+
+    0%,
+    98% {
+        transform: rotate(0deg)
+    }
+
+    90% {
+        transform: rotate(5deg);
+    }
+}
+
+.body2 {
+    width: 19px;
+    height: 16px;
+    background-color: #fdd835;
+    top: 93px;
+    left: -41px;
+    position: absolute;
+    border-radius: 25%;
+    border: 4px solid orange;
+    animation: hhh 3s infinite ease-in-out;
+}
+
+.his {
+    width: 10px;
+    height: 20px;
+    background-color: #bf360c;
+    top: 47px;
+    left: 22px;
+    position: absolute;
+    border-radius: 25%;
+    transform: rotate(358deg);
+}
+
+.she {
+    width: 10px;
+    height: 20px;
+    background-color: #bf360c;
+    top: 69px;
+    left: 23px;
+    position: absolute;
+    border-radius: 25%;
+    animation: h 3s infinite ease-in-out;
+
+}
+
+.block {
+    width: 30px;
+    height: 30px;
+    left: 11px;
+    top: 8px;
+    position: absolute;
+    background: #833ab4;
+    background: linear-gradient(325deg,
+            rgba(131, 58, 180, 1) 0%,
+            rgba(253, 29, 29, 1) 50%,
+            rgba(252, 176, 69, 1) 100%);
+}
+
+.h {
+    width: 19px;
+    height: 16px;
+    background-color: #fdd835;
+    top: 93px;
+    left: 13px;
+    position: absolute;
+    border-radius: 25%;
+    border: 4px solid orange;
+    animation: h 3s infinite ease-in-out;
+
+}
+
+.rot {
+    width: 10px;
+    height: 5px;
+    background-color: red;
+    top: 40px;
+    left: 49px;
+    border-radius: 0 0 10px 10px;
+    position: absolute;
+}
+
+.mila {
+    width: 50px;
+    height: 10px;
+    background-color: #bf360c;
+    top: -12px;
+    left: 27px;
+    position: absolute;
+    border-radius: 100%;
+    border: 4px solid #932d0e;
+    transform: scaleX(1.5);
+}
+
+.shutka {
+    width: 50px;
+    height: 10px;
+    background-color: #bf360c;
+    top: 0px;
+    left: 30px;
+    position: absolute;
+    border-radius: 25% 25% 0 0;
+}
+
+.legs {
+    width: 10px;
+    height: 25px;
+    background-color: #bf360c;
+    top: 132px;
+    left: 57px;
+    position: absolute;
+    border-radius: 25%;
+}
+
+.legs2 {
+    width: 10px;
+    height: 25px;
+    background-color: #bf360c;
+    top: 106px;
+    left: 37px;
+    position: absolute;
+    border-radius: 25%;
+}
+
+.legs3 {
+    width: 10px;
+    height: 25px;
+    background-color: #bf360c;
+    top: 133px;
+    left: 37px;
+    position: absolute;
+    border-radius: 25%;
+}
+
+.legs4 {
+    width: 10px;
+    height: 25px;
+    background-color: #bf360c;
+    top: 106px;
+    left: 57px;
+    position: absolute;
+    border-radius: 25%;
+}
+
+.arms {
+    position: relative;
+    left: 62px;
+    top: 8px;
+
+}
+
+.armss {
+    position: relative;
+    left: 50px;
+    top: 8px;
+
+}
+
+@keyframes l {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    20% {
+        transform: rotate(10deg);
+    }
+
+    /* 30% {
+        transform: rotate(-10deg);
+    } */
+}
+.maks{
+    transform: scale(2.5) translate(-46px, -49px);
+}

@@ -1,0 +1,441 @@
+.box {
+    position: relative;
+}
+.maksh{
+    position: relative;
+    left: -440px;
+}
+.circle {
+    width: 30px;
+    height: 30px;
+    background-color: lightgreen;
+    border-radius: 100px;
+    border: 4px solid #1b5e20;
+    position: absolute;
+    left: 710px;
+    top: 65px;
+    z-index: 10000;
+}
+
+.antena {
+    width: 10px;
+    height: 40px;
+    background-color: lightgreen;
+    border-radius: 100px;
+    position: absolute;
+    left: 723px;
+    top: 28px;
+}
+
+.head {
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    border: 7px solid #1b5e20;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: absolute;
+    left: 650px;
+    top: 100px;
+}
+
+.box-1 {
+    position: relative;
+}
+
+.body {
+    width: 200px;
+    height: 150px;
+    background-color: green;
+    border: 7px solid #1b5e20;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: absolute;
+    left: 625px;
+    top: 290px;
+}
+
+.neg {
+    width: 49px;
+    height: 30px;
+    background-color: #1b5e20;
+    position: absolute;
+    left: 705px;
+    top: 260px;
+}
+
+.box-2 {
+    position: absolute;
+    top: 336px;
+    left: 560px;
+    animation: dire 3.5s infinite;
+    transition: animation 3.5s ease 0s;
+    transform-origin: center;
+    z-index: 22;
+}
+
+@keyframes dire {
+    0% {
+        transform: rotate(0);
+    }
+
+    5% {
+        transform: rotate(-30deg);
+    }
+}
+
+.pleche-1 {
+    width: 40px;
+    height: 60px;
+    background-color: #1b5e20;
+    border-radius: 10px;
+    border: 4px solid green;
+    position: absolute;
+    top: 0px;
+    /*left: -60px;
+*/
+}
+
+.ryka-1 {
+    width: 30px;
+    height: 60px;
+    background-color: #1b5e20;
+    border-radius: 10px;
+    border: 4px solid green;
+    position: absolute;
+    top: 68px;
+    /*left: -55px;*/
+}
+
+.hend-1 {
+    width: 50px;
+    height: 40px;
+    background-color: lightgreen;
+    border: 4px solid green;
+    border-radius: 10px;
+    position: absolute;
+    left: -10px;
+    top: 135px;
+}
+
+.box-4 {
+    position: absolute;
+    left: 336px;
+    top: 333px;
+}
+
+.hend-2 {
+    width: 50px;
+    height: 40px;
+    background-color: lightgreen;
+    border: 4px solid green;
+    border-radius: 10px;
+    position: absolute;
+    top: 133px;
+    left: 535px;
+}
+
+.ryka-2 {
+    width: 30px;
+    height: 60px;
+    background-color: #1b5e20;
+    border-radius: 10px;
+    border: 4px solid green;
+    position: absolute;
+    left: 544px;
+    top: 68px;
+}
+
+.pleche-2 {
+    width: 40px;
+    height: 60px;
+    background-color: #1b5e20;
+    border-radius: 10px;
+    border: 4px solid green;
+    position: absolute;
+    left: 539px;
+    top: 0px;
+}
+
+.box-3 {
+    position: relative;
+}
+
+.leg-1 {
+    width: 50px;
+    height: 90px;
+    background-color: #1b5e20;
+    border: 5px solid green;
+    position: absolute;
+    left: 750px;
+    top: 450px;
+}
+
+.leg-2 {
+    width: 50px;
+    height: 90px;
+    background-color: #1b5e20;
+    border: 5px solid green;
+    position: absolute;
+    left: 655px;
+    top: 450px;
+}
+
+.capci-1 {
+    width: 70px;
+    height: 30px;
+    background-color: #1b5e20;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    position: absolute;
+    top: 548px;
+    left: 745px;
+}
+
+.capci-2 {
+    width: 70px;
+    height: 30px;
+    background-color: #1b5e20;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    position: absolute;
+    left: 650px;
+    top: 548px;
+}
+
+.blokc-1 {
+    width: 40px;
+    height: 40px;
+    background-color: lime;
+    position: absolute;
+    left: 779px;
+    top: 335px;
+    border-radius: 10px;
+    animation: brawl 3s infinite;
+}
+
+@keyframes brawl {
+    0% {
+        background-color: gren
+    }
+
+    10% {
+        background-color: #c8e6c9
+    }
+
+    25% {
+        background-color: #00c853
+    }
+
+    40% {
+        background-color: #66bb6a
+    }
+
+    50% {
+        background-color: lightgreen;
+    }
+
+    100% {
+        background-color: yellow;
+    }
+}
+
+.blokc-2 {
+    width: 40px;
+    height: 40px;
+    background-color: lime;
+    position: absolute;
+    left: 660px;
+    top: 335px;
+    border-radius: 10px;
+    animation: stars 3s infinite;
+}
+
+@keyframes stars {
+    0% {
+        background-color: gren
+    }
+
+    10% {
+        background-color: #9ccc65
+    }
+
+    25% {
+        background-color: #ccff90
+    }
+
+    40% {
+        background-color: #b2ff59
+    }
+
+    50% {
+        background-color: lightgreen;
+    }
+
+    100% {
+        background-color: pink;
+    }
+}
+
+.blokc-3 {
+    width: 40px;
+    height: 40px;
+    background-color: lightgreen;
+    position: absolute;
+    left: 719px;
+    top: 335px;
+    border-radius: 10px;
+    animation: reddaf 3s infinite;
+}
+
+@keyframes reddaf {
+    0% {
+        background-color: gren
+    }
+
+    10% {
+        background-color: #c8e6c9
+    }
+
+    25% {
+        background-color: #eeff41
+    }
+
+    40% {
+        background-color: #9e9d24
+    }
+
+    50% {
+        background-color: lightgreen;
+    }
+
+    100% {
+        background-color: red;
+    }
+}
+
+.blokc-4 {
+    width: 40px;
+    height: 40px;
+    background-color: lightgreen;
+    position: absolute;
+    left: 719px;
+    top: 400px;
+    border-radius: 10px;
+    animation: ttol 3s infinite;
+}
+
+@keyframes ttol {
+    0% {
+        background-color: gren
+    }
+
+    10% {
+        background-color: orange;
+    }
+
+    25% {
+        background-color: cyan;
+    }
+
+    40% {
+        background-color: gren
+    }
+
+    50% {
+        background-color: purple;
+    }
+
+    100% {
+        background-color: brown;
+    }
+}
+
+.eys-1 {
+    width: 40px;
+    height: 25px;
+    background-color: #81c784;
+    border: 4px solid #1b5e20;
+    position: absolute;
+    top: 150px;
+    left: 750px;
+    animation: treple 3.5s infinite;
+}
+
+@keyframes treple {
+    from {
+        transform: scaleY(1);
+    }
+
+    to {
+        transform: scaleY(0.5);
+    }
+}
+
+.eys-2 {
+    width: 40px;
+    height: 25px;
+    background-color: #81c784;
+    border: 4px solid #1b5e20;
+    position: absolute;
+    top: 150px;
+    left: 680px;
+    animation: treple 3.5s infinite;
+}
+
+.ochi-1 {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 5px;
+    position: absolute;
+    left: 695px;
+    top: 155px;
+    animation: ref 3.5s infinite;
+}
+
+@keyframes ref {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(0.5);
+    }
+}
+
+.ochi-2 {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 5px;
+    position: absolute;
+    top: 155px;
+    left: 765px;
+    animation: grr 3.5s infinite;
+}
+
+@keyframes grr {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(0.5);
+    }
+}
+
+.rot {
+    width: 60px;
+    height: 8px;
+    background-color: lightgreen;
+    border: 4px solid #1b5e20;
+    border-radius: 5px;
+    position: absolute;
+    top: 210px;
+    left: 705px;
+}

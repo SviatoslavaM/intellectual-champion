@@ -1,0 +1,304 @@
+.head {
+    position: relative;
+}
+
+.head-one {
+    width: 140px;
+    height: 140px;
+    background-color: #9575cd;
+    border-radius: 100px;
+    border: 9px solid purple;
+    position: absolute;
+    top: 100px;
+    left: 600px;
+}
+
+.eye {
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 50px;
+    border: 6px solid red;
+    position: absolute;
+    top: 147px;
+    left: 624px;
+    animation: close 4s infinite;
+}
+
+.eye-two {
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 50px;
+    border: 6px solid red;
+    position: absolute;
+    top: 147px;
+    left: 692px;
+    animation: close 4s infinite ease-out;
+}
+
+@keyframes close {
+
+    0%,
+    80%,
+    90% {
+        transform: scaleY(1);
+    }
+
+    98% {
+        transform: scaleY(0.08);
+    }
+}
+
+.eye-three {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50px;
+    position: absolute;
+    top: 160px;
+    left: 634px;
+    animation: close 4s infinite;
+}
+
+.eye-for {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50px;
+    position: absolute;
+    top: 160px;
+    left: 702px;
+    animation: close 4s infinite;
+}
+
+.mouse {
+    width: 25px;
+    height: 15px;
+    background-color: orange;
+    border-radius: 50px;
+    border: 6px solid red;
+    position: absolute;
+    top: 194px;
+    left: 662px;
+    animation: close 2s infinite ease-out;
+}
+
+@keyframes close {
+
+    10%,
+    80%,
+    90% {
+        transform: scaleY(1);
+    }
+
+    90% {
+        transform: scaleY(0.08);
+    }
+}
+
+.neg {
+    width: 40px;
+    height: 30px;
+    background-color: purple;
+    position: absolute;
+    top: 257px;
+    left: 659px;
+}
+
+.body {
+    position: relative;
+}
+
+.body-one {
+    width: 170px;
+    height: 140px;
+    background-color: #9575cd;
+    border-radius: 20px;
+    border: 6px solid purple;
+    position: absolute;
+    top: 286px;
+    left: 590px;
+}
+
+.body-two {
+    width: 60px;
+    height: 60px;
+    background-color: purple;
+    border-radius: 50px;
+    border: 5px solid #9575cd;
+    position: absolute;
+    top: 324px;
+    left: 643px;
+    font-size: 38px;
+    animation: changeColor 4s infinite;
+}
+
+@keyframes changeColor {
+    to {
+        box-shadow: 10px 25px 25px 25px #ffe0b2;
+
+    }
+}
+
+.heand {
+    position: relative;
+}
+
+.heand-one {
+    width: 33px;
+    height: 56px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+    top: 303px;
+    left: 557px;
+}
+
+.heand-two {
+    width: 33px;
+    height: 56px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+    top: 358px;
+    left: 557px;
+}
+
+.heand-three {
+    width: 40px;
+    height: 40px;
+    background-color: #ffe0b2;
+    border-radius: 20px;
+    border: 6px solid #ffcc80;
+    position: absolute;
+    top: 414px;
+    left: 546px;
+    font-size: 30px;
+}
+
+.heand-for {
+    width: 33px;
+    height: 56px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+}
+
+.heand-five {
+    width: 33px;
+    height: 56px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+    top: 53px;
+}
+
+.heand-six {
+    width: 40px;
+    height: 40px;
+    background-color: #ffe0b2;
+    border-radius: 20px;
+    border: 6px solid #ffcc80;
+    position: absolute;
+    top: 109px;
+    font-size: 30px;
+}
+
+.legs {
+    position: relative;
+}
+
+.legs-one {
+    width: 60px;
+    height: 80px;
+    background-color: purple;
+    border-radius: 15px;
+    position: absolute;
+    top: 435px;
+    left: 603px;
+}
+
+.legs-two {
+    width: 60px;
+    height: 80px;
+    background-color: purple;
+    border-radius: 15px;
+    position: absolute;
+    top: 435px;
+    left: 695px;
+}
+
+.legs-three {
+    width: 70px;
+    height: 30px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+    top: 522px;
+    left: 598px;
+}
+
+.legs-for {
+    width: 70px;
+    height: 30px;
+    background-color: purple;
+    border-radius: 30px;
+    position: absolute;
+    top: 522px;
+    left: 690px;
+}
+
+.ears {
+    position: relative;
+}
+
+.ears-one {
+    width: 29px;
+    height: 42px;
+    background-color: purple;
+    border-radius: 10px;
+    position: absolute;
+    top: 75px;
+    left: 633px;
+}
+
+.ears-two {
+    width: 29px;
+    height: 42px;
+    background-color: purple;
+    border-radius: 10px;
+    position: absolute;
+    top: 75px;
+    left: 711px;
+}
+
+.heand1 {
+    position: absolute;
+    top: 303px;
+    left: 784px;
+    width: 50px;
+    height: 150px;
+    transform-origin: top center;
+    z-index: 7;
+
+    animation: r 4s infinite ease-in-out;
+}
+
+@keyframes r {
+
+    0%,
+    20%,
+    85%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    45%,
+    65% {
+        transform: rotate(110deg) translateX(-20px);
+    }
+}
+.nastya {
+    transform: translate(-380px, -75px)
+}

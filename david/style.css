@@ -1,0 +1,252 @@
+.golova {
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    position: absolute;
+    top: 100px;
+    left: 350px;
+    border-radius: 100%;
+}
+
+.golova2 {
+    width: 94px;
+    height: 94px;
+    background-color: red;
+    position: absolute;
+    top: 103px;
+    left: 353px;
+    border-radius: 100%;
+}
+
+.rot {
+    width: 20px;
+    height: 10px;
+    background-color: brown;
+    position: absolute;
+    top: 162px;
+    left: 389px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.oko {
+    width: 70px;
+    height: 20px;
+    background-color: darkblue;
+    position: absolute;
+    top: 130px;
+    left: 365px;
+    border-radius: 50px;
+}
+
+.oko1 {
+    width: 20px;
+    height: 12px;
+    background-color: white;
+    position: absolute;
+    top: 134px;
+    left: 374px;
+    border-radius: 50%;
+}
+
+.oko2 {
+    width: 20px;
+    height: 12px;
+    background-color: white;
+    position: absolute;
+    top: 134px;
+    left: 406px;
+    border-radius: 50%;
+}
+
+.oko3 {
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    position: absolute;
+    top: 135px;
+    left: 379px;
+    border-radius: 100%;
+}
+
+.oko4 {
+    background-color: black;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 135px;
+    left: 411px;
+    border-radius: 100%;
+}
+
+.go1 {
+    width: 25px;
+    height: 15px;
+    background-color: darkblue;
+    position: absolute;
+    top: 197px;
+    left: 388px;
+}
+
+.tylyp1 {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: absolute;
+    top: 208px;
+    left: 350px;
+    border-radius: 25%;
+}
+
+.tylyp2 {
+    width: 93px;
+    height: 93px;
+    background-color: darkblue;
+    position: absolute;
+    top: 211px;
+    left: 353px;
+    border-radius: 25%;
+}
+
+.pyka1 {
+    width: 12px;
+    height: 20px;
+    background-color: darkblue;
+    position: absolute;
+    top: 250px;
+    left: 324px;
+    border-radius: 25%;
+}
+
+.pyka2 {
+    width: 12px;
+    height: 20px;
+    background-color: darkblue;
+    position: absolute;
+    top: 270px;
+    left: 324px;
+    border-radius: 25%;
+}
+
+.pyka3 {
+    width: 25px;
+    height: 20px;
+    background-color: #fff176;
+    position: absolute;
+    top: 290px;
+    left: 316px;
+    border-radius: 25%;
+}
+
+.pyka4 {
+    width: 12px;
+    height: 20px;
+    background-color: darkblue;
+    position: absolute;
+    top: 250px;
+    left: 461px;
+    border-radius: 25%;
+    z-index: 1;
+}
+
+.pyka5 {
+    width: 12px;
+    height: 20px;
+    background-color: darkblue;
+    position: absolute;
+    top: 270px;
+    left: 461px;
+    border-radius: 25%;
+    z-index: 1;
+}
+
+.pyka6 {
+    width: 25px;
+    height: 20px;
+    background-color: #fff176;
+    position: absolute;
+    top: 290px;
+    left: 456px;
+    border-radius: 25%;
+    z-index: 1;
+}
+
+.nori {
+    width: 30px;
+    height: 40px;
+    background-color: darkblue;
+    position: absolute;
+    top: 305px;
+    left: 368px;
+    border-radius: 25%;
+}
+
+.nogi2 {
+    width: 30px;
+    height: 40px;
+    background-color: darkblue;
+    position: absolute;
+    top: 305px;
+    left: 402px;
+    border-radius: 25%;
+}
+.nogi3 {
+    width: 26px;
+    height: 12px;
+    background-color: darkblue;
+    position: absolute;
+    top: 344px;
+    left: 408px;
+    border-radius: 25%;
+}
+
+.nogi4 {
+    width: 26px;
+    height: 12px;
+    background-color: darkblue;
+    position: absolute;
+    top: 344px;
+    left: 371px;
+    border-radius: 25%;
+}
+.david{
+    transform: translate(-110px, 10px);
+}
+.plav1 {
+    width: 26px;
+    height: 81px;
+    background-color: red;
+    position: absolute;
+    top: 220px;
+    left: 446px;
+    border-radius: 16%;
+    animation: hero 3s alternate infinite;
+}
+
+@keyframes hero {
+    from {}
+
+    to {
+        transform: skewX(25deg) scale(1.1);
+    }
+}
+
+.emoj {
+    width: 40px;
+    height: 40px;
+    background: yellow;
+    border: 3px solid orange;
+    border-radius: 100px;
+    font-size: 30px;
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    animation: bln 2s alternate infinite;
+}
+
+@keyframes bln {
+    to {
+        transform: scale(1.2);
+    }
+
+}
